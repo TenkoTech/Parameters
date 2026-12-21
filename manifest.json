@@ -1,0 +1,68 @@
+{
+  "id": "tenko.panel.parameters",
+  "name": "Parameters quick actions",
+  "version": "0.3.2",
+  "description": "Arrange the Parameters tabs and their shortcuts. The layouts keep Tenko's tabs with Previous and Next, sort the tabs by title with First and Last, or show only each tab's icon with all four shortcuts. A personal copy can choose which parts of each tab's label show and in what order, title or arrival order, and the shortcuts. Each tab keeps its contributor's content, and Tenko keeps the active receiver.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "parameters"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Parameters quick actions",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "step",
+          "options": [
+            {
+              "value": "step",
+              "label": "Arrival order"
+            },
+            {
+              "value": "ends",
+              "label": "Title order"
+            },
+            {
+              "value": "all",
+              "label": "Icons only"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "parameters",
+      "description": "Navigate the Parameters panel and the tabs that show controls for the active selection.",
+      "keywords": [
+        "parameters panel",
+        "parameter tabs",
+        "active parameters",
+        "parameter controls",
+        "parameters shortcuts"
+      ],
+      "domains": [
+        "navigation",
+        "settings"
+      ]
+    }
+  }
+}
