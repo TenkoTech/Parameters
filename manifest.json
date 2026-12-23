@@ -1,9 +1,23 @@
 {
   "id": "tenko.panel.parameters",
   "name": "Parameters quick actions",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Arrange the Parameters tabs and their shortcuts. The layouts keep Tenko's tabs with Previous and Next, sort the tabs by title with First and Last, or show only each tab's icon with all four shortcuts. A personal copy can choose which parts of each tab's label show and in what order, title or arrival order, and the shortcuts. Each tab keeps its contributor's content, and Tenko keeps the active receiver.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings"
+    ],
+    "optional": [
+      "document",
+      "undo"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
